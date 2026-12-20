@@ -1,0 +1,19 @@
+# Maximiliano Zacarias
+
+> Ingeniero de IA. Desarrollo asistentes de inteligencia artificial, agentes que ejecutan tareas y automatizaciones a medida para empresas de España y Latinoamérica, usando la información propia de cada empresa. Trabajo en remoto, en español.
+
+## Qué hago
+- Asistentes de IA con los datos de la empresa: atienden clientes y ayudan al equipo con manuales, políticas y documentos propios.
+- Asistentes que ejecutan tareas: se les habla en lenguaje natural y completan tareas (consultan sistemas, generan reportes, envían información).
+- Automatización de procesos con IA: documentos, correos, planillas y sistemas conectados entre sí.
+- Desarrollo de IA a medida de cada proceso.
+
+## Cómo se trabaja
+1. Reunión inicial gratuita de 20 minutos.
+2. Definición del alcance: qué se automatiza y con qué información, con cotización cerrada.
+3. Desarrollo, con entregas semanales.
+
+## Enlaces
+- [Sitio web](https://TU-DOMINIO.com/): servicios, demo interactiva y preguntas frecuentes.
+- [LinkedIn](https://www.linkedin.com/in/maximilianozacariasperfil/): perfil profesional.
+- [FILU](https://filu.com.ar): plataforma desarrollada por Maximiliano Zacarias, en producción.
